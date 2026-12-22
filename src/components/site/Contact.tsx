@@ -4,7 +4,7 @@ import { Reveal, SectionLabel } from "./Reveal";
 const cards = [
   { icon: MapPin, label: "Location", value: "Bengaluru, India", href: null as string | null },
   { icon: Mail, label: "Email", value: "anishrnjn@gmail.com", href: "mailto:anishrnjn@gmail.com" },
-  { icon: Linkedin, label: "LinkedIn", value: "linkedin.com/in/anishranjan", href: "https://linkedin.com" },
+  { icon: Linkedin, label: "LinkedIn", value: "linkedin.com/in/anishrnjn", href: "https://www.linkedin.com/in/anishrnjn" },
 ];
 
 export function Contact() {

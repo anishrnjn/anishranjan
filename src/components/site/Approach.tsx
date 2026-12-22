@@ -19,10 +19,7 @@ export function Approach() {
               creativity and execution operate as a connected system.
             </p>
             <p>
-              Rather than treating branding, content, marketing and creative
-              development as separate disciplines. I view them as interconnected
-              components of a larger ecosystem that shapes perception, drives
-              engagement and creates long term business value.
+              Rather than treating branding, content, marketing and creative development as separate disciplines, I view them as connected parts of a larger system that shapes perception, drives engagement and creates long-term business value.
             </p>
             <p className="text-muted-foreground">
               The addition of AI has only strengthened this belief.

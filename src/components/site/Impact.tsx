@@ -3,10 +3,10 @@ import { Reveal, SectionLabel } from "./Reveal";
 import { Instagram, Linkedin, Users, Youtube } from "lucide-react";
 
 const stats = [
-  { value: 16000, suffix: "+", label: "YouTube Subscribers Built Through Content Systems", icon: Youtube },
-  { value: 45000, suffix: "+", label: "Instagram Audience Growth Through Strategic Communication", icon: Instagram },
-  { value: 9000, suffix: "+", label: "LinkedIn Community Growth Across Organizations", icon: Linkedin },
-  { value: 1850, suffix: "+", label: "Community Members & Enterprise Clients Acquired", icon: Users },
+  { value: 13000, suffix: "+", label: "YouTube Subscribers Added (3K to 16K+)", icon: Youtube },
+  { value: 13000, suffix: "+", label: "Instagram Followers Added (32K to 45K+)", icon: Instagram },
+  { value: 9000, suffix: "+", label: "LinkedIn Followers Reached at Texnere (from 6K)", icon: Linkedin },
+  { value: 1850, suffix: "+", label: "Community Members Acquired at GHRC", icon: Users },
 ];
 
 export function Impact() {

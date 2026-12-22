@@ -4,7 +4,7 @@ import breadthVisual from "@/assets/breadth-visual.jpg";
 
 const items = [
   { icon: Globe2, title: "15+ Years", body: "Building Brands & Marketing Systems" },
-  { icon: MapPin, title: "Major Markets", body: "Bangalore · Mumbai · Delhi NCR · Dubai" },
+  { icon: MapPin, title: "Major Markets", body: "Bengaluru · Mumbai · Delhi NCR · Dubai" },
   {
     icon: Building2,
     title: "Multiple Industries",

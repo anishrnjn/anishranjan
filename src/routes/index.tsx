@@ -13,15 +13,17 @@ import { AiSystems } from "@/components/site/AiSystems";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
 
-const title = "Anish Ranjan — Brand, Content & Marketing Leader";
+const title = "Anish Ranjan | Brand Strategy & AI-Powered Marketing";
 const description =
-  "Anish Ranjan is a senior Brand, Content & Creative Strategist building scalable marketing systems, content ecosystems and AI-driven marcom for ambitious organizations.";
+  "Brand and marketing leader in Bengaluru with 15+ years of experience. I build brands, websites and AI-powered marketing systems.";
 
 const ldJson = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Anish Ranjan",
-  jobTitle: "Brand, Content & Marketing Leader",
+  jobTitle: "Brand Strategy & AI-Powered Marketing Leader",
+  url: "https://www.anishranjan.com",
+  sameAs: ["https://www.linkedin.com/in/anishrnjn"],
   description,
   address: { "@type": "PostalAddress", addressLocality: "Bengaluru", addressCountry: "IN" },
   knowsAbout: [
@@ -44,9 +46,13 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: description },
       { property: "og:type", content: "profile" },
       { property: "og:url", content: "/" },
+      { property: "og:image", content: "https://www.anishranjan.com/anish-ranjan-social-share.png" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
+      { name: "twitter:image", content: "https://www.anishranjan.com/anish-ranjan-social-share.png" },
     ],
     links: [{ rel: "canonical", href: "/" }],
     scripts: [

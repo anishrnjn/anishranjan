@@ -53,9 +53,9 @@ export function Hero() {
             className="mt-7 space-y-4 text-[17px] leading-relaxed text-muted-foreground lg:text-[18px] text-pretty max-w-2xl"
           >
             <p>
-              I help businesses build stronger brand perception, audience engagement
-              and market impact by combining brand strategy, content ecosystems,
-              creative leadership and AI-powered marketing workflows.
+              I help businesses build stronger brands by combining brand strategy,
+              content, creative leadership and AI-powered marketing systems that I
+              build and run myself.
             </p>
             <p>
               Over the last 15+ years, I've evolved from brand identity design into
@@ -127,7 +127,7 @@ export function Hero() {
             <div className="absolute inset-x-4 bottom-4 flex items-center justify-between rounded-2xl border border-border/60 bg-background/85 px-4 py-3 backdrop-blur">
               <div>
                 <div className="font-display text-sm font-bold text-foreground">Anish Ranjan</div>
-                <div className="text-xs text-muted-foreground">Brand, Content & Creative Strategist</div>
+                <div className="text-xs text-muted-foreground">Marketing Manager, Opptimise</div>
               </div>
               <div className="hidden items-center gap-1 rounded-full bg-foreground/5 px-2.5 py-1 text-[11px] font-medium text-foreground/70 sm:inline-flex">
                 <span className="size-1.5 rounded-full bg-success" /> Bengaluru

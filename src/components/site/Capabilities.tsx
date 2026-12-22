@@ -57,12 +57,12 @@ const columns = [
     icon: BrainCircuit,
     title: "AI & Emerging Systems",
     items: [
-      "AI-Assisted Marketing Workflows",
+      "Custom AI Tools",
+      "Vibe Coding (Claude Code, Codex, Cursor)",
+      "AI Content Systems",
       "Research Automation",
-      "Content Systems",
-      "Creative Automation",
-      "Workflow Optimization",
-      "AI-Augmented Production",
+      "SEO & AI Search",
+      "AI Video Production",
     ],
   },
 ];
