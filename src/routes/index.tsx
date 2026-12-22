@@ -8,7 +8,6 @@ import { Capabilities } from "@/components/site/Capabilities";
 import { FeaturedWork } from "@/components/site/FeaturedWork";
 import { Experience } from "@/components/site/Experience";
 import { Approach } from "@/components/site/Approach";
-import { Thinking } from "@/components/site/Thinking";
 import { AiSystems } from "@/components/site/AiSystems";
 import { Contact } from "@/components/site/Contact";
 import { Footer } from "@/components/site/Footer";
@@ -45,7 +44,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "profile" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://www.anishranjan.com/" },
       { property: "og:image", content: "https://www.anishranjan.com/anish-ranjan-social-share.png" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
@@ -54,7 +53,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:description", content: description },
       { name: "twitter:image", content: "https://www.anishranjan.com/anish-ranjan-social-share.png" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://www.anishranjan.com/" }],
     scripts: [
       { type: "application/ld+json", children: JSON.stringify(ldJson) },
     ],
@@ -75,7 +74,6 @@ function Index() {
         <FeaturedWork />
         <Experience />
         <Approach />
-        <Thinking />
         <AiSystems />
         <Contact />
       </main>

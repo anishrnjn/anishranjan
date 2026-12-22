@@ -9,6 +9,7 @@ type Job = {
   dates: string;
   impact: { value: string; label: string }[];
   leads: string[];
+  leadsLabel?: string;
   contributions?: string[];
   industries?: string[];
   brands?: string[];
@@ -17,9 +18,35 @@ type Job = {
 
 const jobs: Job[] = [
   {
+    company: "OPPTIMISE",
+    role: "Marketing Manager",
+    dates: "July 2026 – Present",
+    impact: [
+      { value: "0 → Live", label: "Company Website Designed & Built" },
+      { value: "75/100", label: "SEO Audit Score" },
+      { value: "27", label: "Qualified Leads From One Industry Event" },
+    ],
+    leads: [
+      "Brand Strategy",
+      "Website",
+      "SEO & AI Search",
+      "Content",
+      "Outreach",
+      "Events",
+      "AI Video",
+    ],
+    contributions: [
+      "Built the brand from scratch: positioning, messaging and visual identity",
+      "Designed and developed opptimise.com with Google AI Studio and Claude Code",
+      "Built AI systems for SEO, content, research and video production",
+      "Delivered two stalls at NHRD HR Showcase 2026, where Opptimise was a finalist for Best HR Startup Practice",
+    ],
+  },
+  {
     company: "PROPERTY FIRST",
     role: "Assistant General Manager – Marcom",
-    dates: "October 2025 – Present",
+    dates: "October 2025 – June 2026",
+    leadsLabel: "What I Led",
     impact: [
       { value: "3K → 16K+", label: "YouTube Subscribers in 8 Months" },
       { value: "32K → 45K+", label: "Instagram Followers via Strategic Content Systems" },
@@ -63,7 +90,7 @@ const jobs: Job[] = [
     dates: "January 2024 – March 2025",
     impact: [
       { value: "9,000+", label: "LinkedIn Followers" },
-      { value: "1,850+", label: "Community Members & Enterprise Clients" },
+      { value: "1,850+", label: "Community Members Acquired" },
       { value: "Global", label: "Recognition Across Industries" },
     ],
     leads: ["Brand Strategy", "Community Growth", "Content Ecosystems", "Thought Leadership"],
@@ -133,48 +160,61 @@ function JobCard({ job, defaultOpen }: { job: Job; defaultOpen?: boolean }) {
             transition={{ duration: 0.35, ease: [0.2, 0.7, 0.2, 1] }}
             className="overflow-hidden"
           >
-            <div className="border-t border-border px-7 pb-9 pt-7 lg:px-9">
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-                {job.impact.map((m) => (
-                  <div key={m.label} className="rounded-2xl bg-surface p-5">
-                    <div className="font-display text-2xl font-extrabold tracking-tight text-foreground">
-                      {m.value}
+            {(job.impact.length > 0 ||
+              job.leads.length > 0 ||
+              job.contributions ||
+              job.organizations ||
+              job.brands ||
+              job.industries) && (
+              <div className="border-t border-border px-7 pb-9 pt-7 lg:px-9">
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                  {job.impact.map((m) => (
+                    <div key={m.label} className="rounded-2xl bg-surface p-5">
+                      <div className="font-display text-2xl font-extrabold tracking-tight text-foreground">
+                        {m.value}
+                      </div>
+                      <div className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+                        {m.label}
+                      </div>
                     </div>
-                    <div className="mt-1.5 text-xs leading-relaxed text-muted-foreground">{m.label}</div>
-                  </div>
-                ))}
-              </div>
-
-              <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-                <div>
-                  <div className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                    What I Lead
-                  </div>
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {job.leads.map((l) => (
-                      <span
-                        key={l}
-                        className="rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground/80"
-                      >
-                        {l}
-                      </span>
-                    ))}
-                  </div>
+                  ))}
                 </div>
-                {(job.contributions || job.organizations || job.brands || job.industries) && (
+
+                <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
                   <div>
                     <div className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-                      {job.contributions
-                        ? "Key Contributions"
-                        : job.organizations
-                          ? "Organizations Engaged"
-                          : job.brands
-                            ? "Brands & Industries"
-                            : "Industries"}
+                      {job.leadsLabel || "What I Lead"}
                     </div>
-                    <ul className="mt-4 space-y-2.5">
-                      {(job.contributions || job.organizations || job.brands || job.industries || []).map(
-                        (it) => (
+                    <div className="mt-4 flex flex-wrap gap-2">
+                      {job.leads.map((l) => (
+                        <span
+                          key={l}
+                          className="rounded-full border border-border bg-background px-3 py-1.5 text-xs font-medium text-foreground/80"
+                        >
+                          {l}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                  {(job.contributions || job.organizations || job.brands || job.industries) && (
+                    <div>
+                      <div className="text-xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
+                        {job.contributions
+                          ? "Key Contributions"
+                          : job.organizations
+                            ? "Organizations Engaged"
+                            : job.brands
+                              ? "Brands & Industries"
+                              : "Industries"}
+                      </div>
+                      <ul className="mt-4 space-y-2.5">
+                        {(
+                          job.contributions ||
+                          job.organizations ||
+                          job.brands ||
+                          job.industries ||
+                          []
+                        ).map((it) => (
                           <li
                             key={it}
                             className="flex items-start gap-2 text-sm text-foreground/85"
@@ -182,25 +222,25 @@ function JobCard({ job, defaultOpen }: { job: Job; defaultOpen?: boolean }) {
                             <span className="mt-2 size-1 shrink-0 rounded-full bg-accent" />
                             <span>{it}</span>
                           </li>
-                        ),
-                      )}
-                    </ul>
-                    {job.brands && job.industries && (
-                      <div className="mt-5 flex flex-wrap gap-1.5">
-                        {job.industries.map((i) => (
-                          <span
-                            key={i}
-                            className="rounded-md bg-foreground/[0.04] px-2 py-1 text-[11px] font-medium text-muted-foreground"
-                          >
-                            {i}
-                          </span>
                         ))}
-                      </div>
-                    )}
-                  </div>
-                )}
+                      </ul>
+                      {job.brands && job.industries && (
+                        <div className="mt-5 flex flex-wrap gap-1.5">
+                          {job.industries.map((i) => (
+                            <span
+                              key={i}
+                              className="rounded-md bg-foreground/[0.04] px-2 py-1 text-[11px] font-medium text-muted-foreground"
+                            >
+                              {i}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
               </div>
-            </div>
+            )}
           </motion.div>
         )}
       </AnimatePresence>

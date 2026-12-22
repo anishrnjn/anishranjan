@@ -12,7 +12,7 @@ export function Contact() {
     <section id="contact" className="bg-surface py-24 lg:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal>
-          <SectionLabel index="11" label="Contact" />
+          <SectionLabel index="10" label="Contact" />
           <h2 className="max-w-4xl font-display text-3xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-4xl lg:text-[64px] text-balance">
             Let's Build Brands That{" "}
             <span className="text-muted-foreground/60">Create Lasting Impact.</span>

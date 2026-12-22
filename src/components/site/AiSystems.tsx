@@ -31,7 +31,7 @@ export function AiSystems() {
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
         <Reveal>
           <div className="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-dark-foreground/60">
-            <span className="text-accent">10</span>
+            <span className="text-accent">09</span>
             <span className="h-px w-8 bg-dark-foreground/20" />
             <span>AI & Modern Marketing Systems</span>
           </div>

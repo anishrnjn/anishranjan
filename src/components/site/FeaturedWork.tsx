@@ -33,19 +33,178 @@ type CaseStudy = {
     funnel?: string[];
     whyDifferent?: string;
     meta?: { organization?: string; program?: string; partner?: string };
+    externalLink?: { label: string; href: string };
   };
 };
 
 const cases: CaseStudy[] = [
   {
     n: "01",
+    client: "Opptimise",
+    title: "Building a Brand, Website and AI-Powered Marketing Function From Zero",
+    body: "Joined an HR-tech startup with no brand, website or outreach. Built all three in five months as a one-person marketing team, using AI systems with human review.",
+    tags: ["Brand Strategy", "Website", "SEO", "AI Systems"],
+    details: {
+      role: "Marketing Manager",
+      duration: "July 2026 – Present",
+      externalLink: { label: "Visit opptimise.com", href: "https://opptimise.com" },
+      challenge: {
+        intro:
+          "Opptimise helps companies make better hiring and leadership decisions. When I joined, it had no brand story, no website and no way to reach buyers. The work of a full marketing team had to be done by one person.",
+      },
+      objective: {
+        intro: "",
+        items: [
+          "Give the company a clear position and identity",
+          "Launch a website that explains the product",
+          "Build marketing systems one person can run",
+        ],
+      },
+      built: [
+        {
+          n: "01",
+          heading: "Brand foundation",
+          intro: "Positioning, messaging, visual identity guidelines and content strategy.",
+        },
+        {
+          n: "02",
+          heading: "Website",
+          intro:
+            "Designed and developed opptimise.com with Google AI Studio and Claude Code, from site structure and content to launch.",
+        },
+        {
+          n: "03",
+          heading: "SEO and AI search",
+          intro: "Audits, technical fixes, structured data, analytics and keyword-led content.",
+        },
+        {
+          n: "04",
+          heading: "AI marketing systems",
+          intro:
+            "Weekly research, AI-assisted content drafting and outreach support. A person reviews the work before it goes out.",
+        },
+        {
+          n: "05",
+          heading: "Events and video",
+          intro:
+            "Two stalls at NHRD HR Showcase 2026, plus explainer, brand and event videos produced in-house.",
+        },
+      ],
+      outcomes: {
+        items: [
+          "Website live, with the SEO audit score raised from 52 at the first audit to 75",
+          "Search impressions up about 6x from an early, small base",
+          "27 qualified leads from NHRD HR Showcase 2026",
+          "Finalist, Best HR Startup Practice",
+        ],
+      },
+      lesson: {
+        heading: "Key Learning",
+        body: [
+          "AI let one person cover the work of several roles. The brand decisions still had to come first, because every system I built depends on them.",
+        ],
+      },
+    },
+  },
+  {
+    n: "02",
+    client: "SEO Triage",
+    title: "Building a Custom AI Tool That Decides Which SEO Problems Matter",
+    body: "SEO audits produce long lists of issues with no sense of priority. I built a Claude Code skill that ranks them by business impact.",
+    tags: ["AI Tools", "SEO", "Claude Code", "Vibe Coding"],
+    details: {
+      role: "Concept, framework and build",
+      duration: "December 2026",
+      challenge: {
+        intro:
+          "Most audit tools end with a score and a long list. Neither tells a small team what to fix on Monday morning.",
+      },
+      built: [
+        {
+          n: "01",
+          heading: "A reusable framework",
+          intro:
+            "Issues are rated Critical, High, Medium or Hygiene, then re-ranked using a profile of the business and its most important pages.",
+        },
+        {
+          n: "02",
+          heading: "The tool",
+          intro:
+            "A Claude Code skill that works on top of the open-source claude-seo plugin and combines crawl data with Google Search Console data.",
+        },
+        {
+          n: "03",
+          heading: "A test site",
+          intro:
+            "A small website with problems planted on purpose, used to check whether the tool finds them.",
+        },
+      ],
+      outcomes: {
+        items: [
+          "Caught all 12 planted issues in the benchmark test",
+          "Designed to be reused on other websites",
+        ],
+      },
+      lesson: {
+        heading: "Key Learning",
+        body: ["A list of 100 issues is not a plan. Putting the first five in the right order is."],
+      },
+    },
+  },
+  {
+    n: "03",
+    client: "AI Video Production",
+    title: "Producing Brand and Event Videos In-House With AI",
+    body: "Set up an AI video workflow covering script, characters, scenes, voiceover and final edit, and used it for explainer, brand and event videos.",
+    tags: ["AI Video", "Creative Direction", "Storytelling"],
+    details: {
+      role: "Creative direction and production",
+      duration: "September – December 2026",
+      challenge: {
+        intro:
+          "A young company needed videos for its website, social channels and event booth, without an agency or a film crew.",
+      },
+      built: [
+        {
+          n: "01",
+          heading: "Script and storyboard",
+          intro: "Every video starts with one message and a scene plan.",
+        },
+        {
+          n: "02",
+          heading: "Characters and scenes",
+          intro:
+            "OpenArt and Kling, using reference characters so the same people appear across scenes.",
+        },
+        {
+          n: "03",
+          heading: "Voice and motion",
+          intro: "AI voiceover from ElevenLabs, with motion graphics and editing done with Claude.",
+        },
+      ],
+      outcomes: {
+        items: [
+          "Five videos produced for NHRD HR Showcase 2026",
+          "Explainer and brand videos produced in-house",
+        ],
+      },
+      lesson: {
+        heading: "Key Learning",
+        body: [
+          "The tools make scenes quickly. The time goes into deciding what each scene has to say.",
+        ],
+      },
+    },
+  },
+  {
+    n: "04",
     client: "Property First",
     title: "Building a Scalable Marketing, Content & Creative Engine from Scratch",
     body: "Built an end to end marketing and creative ecosystem from the ground up. I worked on  structuring the right teams, workflows, AI enabled production and brand systems to support multiple launches in a fast-scaling real estate business.",
     tags: ["Creative Operations", "Marketing Systems", "AI Integration", "Brand Communication"],
     details: {
       role: "Assistant General Manager – Marcom",
-      duration: "October 2025 – Present",
+      duration: "October 2025 – June 2026",
       challenge: {
         intro:
           "When I joined Property First, the company was scaling rapidly in the highly competitive Bengaluru real estate market.",
@@ -72,7 +231,8 @@ const cases: CaseStudy[] = [
         {
           n: "01",
           heading: "Established the Creative & Content Function",
-          intro: "Built the company's internal creative and content ecosystem from the ground up. This included:",
+          intro:
+            "Built the company's internal creative and content ecosystem from the ground up. This included:",
           bullets: [
             "Team structure",
             "Roles & responsibilities",
@@ -93,7 +253,8 @@ const cases: CaseStudy[] = [
             "Social Media Content",
             "Sales Enablement Assets",
           ],
-          outro: "This helped create consistency across multiple projects and customer touchpoints.",
+          outro:
+            "This helped create consistency across multiple projects and customer touchpoints.",
         },
         {
           n: "03",
@@ -108,7 +269,8 @@ const cases: CaseStudy[] = [
             "Video Scripting",
             "Campaign Planning",
           ],
-          outro: "Resulting in significantly faster turnaround times and increased production efficiency.",
+          outro:
+            "Resulting in significantly faster turnaround times and increased production efficiency.",
         },
         {
           n: "04",
@@ -141,10 +303,26 @@ const cases: CaseStudy[] = [
       ],
       projects: {
         items: [
-          { name: "Godrej Bannerghatta", description: "Township launch communication strategy, positioning support, content systems and campaign assets." },
-          { name: "Century Jakkur", description: "Launch messaging, marketing communication and campaign content development." },
-          { name: "Lodha Sadahalli", description: "Pre-launch communication strategy and investor-focused marketing content." },
-          { name: "Godrej Crown Residences", description: "Launch communication, positioning support and content ecosystem creation." },
+          {
+            name: "Godrej Bannerghatta",
+            description:
+              "Township launch communication strategy, positioning support, content systems and campaign assets.",
+          },
+          {
+            name: "Century Jakkur",
+            description:
+              "Launch messaging, marketing communication and campaign content development.",
+          },
+          {
+            name: "Lodha Sadahalli",
+            description:
+              "Pre-launch communication strategy and investor-focused marketing content.",
+          },
+          {
+            name: "Godrej Crown Residences",
+            description:
+              "Launch communication, positioning support and content ecosystem creation.",
+          },
         ],
       },
       outcomes: {
@@ -167,9 +345,10 @@ const cases: CaseStudy[] = [
     },
   },
   {
-    n: "02",
+    n: "05",
     client: "Godrej Properties – Godrej Vanantara",
-    title: "Reframing the South Bangalore Upgrade Story Through Nature Led Positioning & Lead Generation",
+    title:
+      "Reframing the South Bangalore Upgrade Story Through Nature Led Positioning & Lead Generation",
     body: "Identified the right audience, uncovered the consumer tension between connectivity and nature. I built a positioning and messaging architecture that powered lead generation for a premium township on Bannerghatta Road.",
     tags: ["Positioning Strategy", "Consumer Insight", "Messaging Architecture", "Lead Generation"],
     details: {
@@ -235,13 +414,15 @@ const cases: CaseStudy[] = [
         {
           n: "03",
           heading: "Positioning Development",
-          intro: "Several positioning territories were explored before narrowing down the strongest strategic directions:",
+          intro:
+            "Several positioning territories were explored before narrowing down the strongest strategic directions:",
           bullets: [
             "Thoughtfully Planned Living - A township designed around how people actually live",
             "Luxury Without Chaos - Premium living without the congestion that accompanies urban growth",
             "Human Centric Township Living - A community built around wellbeing, space and everyday comfort",
           ],
-          outro: "Across all territories, one idea remained consistent: Nature Is Not An Amenity. It Is The Core Proposition.",
+          outro:
+            "Across all territories, one idea remained consistent: Nature Is Not An Amenity. It Is The Core Proposition.",
         },
         {
           n: "04",
@@ -299,7 +480,7 @@ const cases: CaseStudy[] = [
     },
   },
   {
-    n: "03",
+    n: "06",
     client: "Global HR Community (GHRC)",
     title: "Building a Community-Led Brand in the HR & Future of Work Space",
     body: "Developed communication strategies, content ecosystems and engagement frameworks that strengthened community growth and brand trust across a professional HR network.",
@@ -322,14 +503,16 @@ const cases: CaseStudy[] = [
         ],
       },
       objective: {
-        intro: "Position GHRC as a trusted platform for learning, networking, and professional development through strategic communication, content, and community engagement initiatives.",
+        intro:
+          "Position GHRC as a trusted platform for learning, networking, and professional development through strategic communication, content, and community engagement initiatives.",
         items: [],
       },
       built: [
         {
           n: "01",
           heading: "Strengthened Brand Communication",
-          intro: "Developed communication strategies that improved consistency across community touchpoints. This included:",
+          intro:
+            "Developed communication strategies that improved consistency across community touchpoints. This included:",
           bullets: [
             "Brand Messaging",
             "Community Communication",
@@ -379,7 +562,8 @@ const cases: CaseStudy[] = [
         {
           n: "05",
           heading: "Enabled Program Marketing",
-          intro: "Supporting the Singularity University India Program. Developed communication and marketing initiatives that helped drive awareness and engagement for the Singularity University India program associated with Singularity University and Peter Diamandis. This required translating complex innovation-focused topics into compelling communication that resonated with the GHRC audience.",
+          intro:
+            "Supporting the Singularity University India Program. Developed communication and marketing initiatives that helped drive awareness and engagement for the Singularity University India program associated with Singularity University and Peter Diamandis. This required translating complex innovation-focused topics into compelling communication that resonated with the GHRC audience.",
         },
       ],
       highlights: [
@@ -407,7 +591,7 @@ const cases: CaseStudy[] = [
     },
   },
   {
-    n: "04",
+    n: "07",
     client: "Singularity India Program",
     title: "Leveraging a Professional Community to Drive Program Awareness, Engagement & Sales",
     body: "Converted an existing professional community into a highly engaged audience capable of generating registrations and program participation for a premium innovation learning program.",
@@ -431,12 +615,14 @@ const cases: CaseStudy[] = [
         ],
       },
       objective: {
-        intro: "Use GHRC's existing community ecosystem to create awareness, build trust, generate engagement, and ultimately support registrations for the Singularity India Program.",
+        intro:
+          "Use GHRC's existing community ecosystem to create awareness, build trust, generate engagement, and ultimately support registrations for the Singularity India Program.",
         items: [],
       },
       approach: {
         heading: "Strategic Approach",
-        intro: "Community-Led Marketing Instead of Traditional Advertising. Rather than relying solely on paid promotion, the strategy focused on activating an existing professional audience that already trusted the GHRC platform. The approach centered around:",
+        intro:
+          "Community-Led Marketing Instead of Traditional Advertising. Rather than relying solely on paid promotion, the strategy focused on activating an existing professional audience that already trusted the GHRC platform. The approach centered around:",
         items: [
           "Audience Education",
           "Thought Leadership",
@@ -449,7 +635,8 @@ const cases: CaseStudy[] = [
         {
           n: "01",
           heading: "Audience Mapping",
-          intro: "Identified segments within the GHRC ecosystem most likely to resonate with the program. This included:",
+          intro:
+            "Identified segments within the GHRC ecosystem most likely to resonate with the program. This included:",
           bullets: [
             "HR Leaders",
             "Business Leaders",
@@ -461,12 +648,14 @@ const cases: CaseStudy[] = [
         {
           n: "02",
           heading: "Program Positioning",
-          intro: "Helped communicate the program in a way that connected future technologies and innovation with real business opportunities and leadership challenges. The communication moved beyond features and focused on outcomes.",
+          intro:
+            "Helped communicate the program in a way that connected future technologies and innovation with real business opportunities and leadership challenges. The communication moved beyond features and focused on outcomes.",
         },
         {
           n: "03",
           heading: "Content-Led Awareness Campaigns",
-          intro: "Developed content designed to generate curiosity, build credibility, educate audiences, and increase consideration. Content formats included:",
+          intro:
+            "Developed content designed to generate curiosity, build credibility, educate audiences, and increase consideration. Content formats included:",
           bullets: [
             "Thought Leadership",
             "Speaker Highlights",
@@ -478,7 +667,8 @@ const cases: CaseStudy[] = [
         {
           n: "04",
           heading: "Community Activation",
-          intro: "Leveraged GHRC's existing audience and engagement channels to amplify communication. This included:",
+          intro:
+            "Leveraged GHRC's existing audience and engagement channels to amplify communication. This included:",
           bullets: [
             "Community Communication",
             "Email Campaigns",
@@ -486,12 +676,14 @@ const cases: CaseStudy[] = [
             "Member Outreach",
             "Event-Based Engagement",
           ],
-          outro: "The goal was to convert trust already established within the community into program interest.",
+          outro:
+            "The goal was to convert trust already established within the community into program interest.",
         },
         {
           n: "05",
           heading: "Conversion Support",
-          intro: "Created communication assets that helped move audiences from awareness to consideration and ultimately registration. This included:",
+          intro:
+            "Created communication assets that helped move audiences from awareness to consideration and ultimately registration. This included:",
           bullets: [
             "Promotional Communication",
             "Registration Messaging",
@@ -534,7 +726,10 @@ export function FeaturedWork() {
   const active = openIndex !== null ? cases[openIndex] : null;
 
   return (
-    <section id="work" className="relative overflow-hidden bg-dark py-24 text-dark-foreground lg:py-32">
+    <section
+      id="work"
+      className="relative overflow-hidden bg-dark py-24 text-dark-foreground lg:py-32"
+    >
       <div className="absolute inset-0 bg-grid-dark mask-radial-fade opacity-60" />
       <div className="absolute -top-32 left-1/2 size-[600px] -translate-x-1/2 rounded-full bg-accent/15 blur-3xl" />
 
@@ -568,7 +763,9 @@ export function FeaturedWork() {
                   </button>
                 </div>
                 <div className="mt-6 text-sm font-semibold text-accent">{c.client}</div>
-                <h3 className="mt-3 font-display text-xl font-bold leading-snug lg:text-2xl">{c.title}</h3>
+                <h3 className="mt-3 font-display text-xl font-bold leading-snug lg:text-2xl">
+                  {c.title}
+                </h3>
                 <p className="mt-4 text-[15px] leading-relaxed text-dark-foreground/70">{c.body}</p>
                 <div className="mt-7 flex flex-wrap gap-2">
                   {c.tags.map((t) => (
@@ -609,13 +806,29 @@ export function FeaturedWork() {
                 </DialogDescription>
               </DialogHeader>
 
-              <div className="mt-2 grid grid-cols-2 gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+              {active.details.externalLink && (
+                <a
+                  href={active.details.externalLink.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-accent-foreground transition-colors hover:bg-accent/90"
+                >
+                  {active.details.externalLink.label}
+                  <ArrowUpRight className="size-4" />
+                </a>
+              )}
+
+              <div className="mt-2 grid grid-cols-1 gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4 sm:grid-cols-2">
                 <div>
-                  <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">Role</div>
+                  <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">
+                    Role
+                  </div>
                   <div className="mt-1 text-sm font-medium">{active.details.role}</div>
                 </div>
                 <div>
-                  <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">Duration</div>
+                  <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">
+                    Duration
+                  </div>
                   <div className="mt-1 text-sm font-medium">{active.details.duration}</div>
                 </div>
               </div>
@@ -624,19 +837,27 @@ export function FeaturedWork() {
                 <div className="mt-3 grid grid-cols-1 gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-4 sm:grid-cols-3">
                   {active.details.meta.organization && (
                     <div>
-                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">Organization</div>
-                      <div className="mt-1 text-sm font-medium">{active.details.meta.organization}</div>
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">
+                        Organization
+                      </div>
+                      <div className="mt-1 text-sm font-medium">
+                        {active.details.meta.organization}
+                      </div>
                     </div>
                   )}
                   {active.details.meta.program && (
                     <div>
-                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">Program</div>
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">
+                        Program
+                      </div>
                       <div className="mt-1 text-sm font-medium">{active.details.meta.program}</div>
                     </div>
                   )}
                   {active.details.meta.partner && (
                     <div>
-                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">Partner</div>
+                      <div className="text-[11px] font-semibold uppercase tracking-wider text-dark-foreground/50">
+                        Partner
+                      </div>
                       <div className="mt-1 text-sm font-medium">{active.details.meta.partner}</div>
                     </div>
                   )}
@@ -668,17 +889,26 @@ export function FeaturedWork() {
 
               {active.details.overview && (
                 <div className="mt-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Overview</h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/75">{active.details.overview}</p>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Overview
+                  </h4>
+                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/75">
+                    {active.details.overview}
+                  </p>
                 </div>
               )}
 
               {active.details.coreRole && (
                 <div className="mt-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Core Role</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Core Role
+                  </h4>
                   <ul className="mt-3 space-y-2.5">
                     {active.details.coreRole.map((h) => (
-                      <li key={h} className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80">
+                      <li
+                        key={h}
+                        className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80"
+                      >
                         <span className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
                         <span>{h}</span>
                       </li>
@@ -689,17 +919,28 @@ export function FeaturedWork() {
 
               {active.details.challenge && (
                 <div className="mt-6">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">The Challenge</h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">{active.details.challenge.intro}</p>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    The Challenge
+                  </h4>
+                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">
+                    {active.details.challenge.intro}
+                  </p>
                   {active.details.challenge.body && (
-                    <p className="mt-3 text-[15px] leading-relaxed text-dark-foreground/70">{active.details.challenge.body}</p>
+                    <p className="mt-3 text-[15px] leading-relaxed text-dark-foreground/70">
+                      {active.details.challenge.body}
+                    </p>
                   )}
                   {active.details.challenge.requirements && (
                     <>
-                      <p className="mt-4 text-sm text-dark-foreground/60">The organization required:</p>
+                      <p className="mt-4 text-sm text-dark-foreground/60">
+                        The organization required:
+                      </p>
                       <ul className="mt-2 space-y-2">
                         {active.details.challenge.requirements.map((r) => (
-                          <li key={r} className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80">
+                          <li
+                            key={r}
+                            className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80"
+                          >
                             <span className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
                             <span>{r}</span>
                           </li>
@@ -712,11 +953,20 @@ export function FeaturedWork() {
 
               {active.details.objective && (
                 <div className="mt-6 rounded-2xl border border-accent/20 bg-accent/5 p-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-accent">My Objective</h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">{active.details.objective.intro}</p>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-accent">
+                    My Objective
+                  </h4>
+                  {active.details.objective.intro && (
+                    <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">
+                      {active.details.objective.intro}
+                    </p>
+                  )}
                   <ul className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
                     {active.details.objective.items.map((it) => (
-                      <li key={it} className="flex gap-2 text-[14px] leading-relaxed text-dark-foreground/85">
+                      <li
+                        key={it}
+                        className="flex gap-2 text-[14px] leading-relaxed text-dark-foreground/85"
+                      >
                         <span className="text-accent">✓</span>
                         <span>{it}</span>
                       </li>
@@ -730,11 +980,16 @@ export function FeaturedWork() {
                   <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
                     {active.details.approach.heading || "Strategic Approach"}
                   </h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">{active.details.approach.intro}</p>
+                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">
+                    {active.details.approach.intro}
+                  </p>
                   {active.details.approach.items && active.details.approach.items.length > 0 && (
                     <ul className="mt-3 space-y-2">
                       {active.details.approach.items.map((it) => (
-                        <li key={it} className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80">
+                        <li
+                          key={it}
+                          className="flex gap-3 text-[15px] leading-relaxed text-dark-foreground/80"
+                        >
                           <span className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
                           <span>{it}</span>
                         </li>
@@ -746,23 +1001,37 @@ export function FeaturedWork() {
 
               {active.details.built && (
                 <div className="mt-6">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">What I Built</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    What I Built
+                  </h4>
                   <div className="mt-4 space-y-4">
                     {active.details.built.map((s) => (
-                      <div key={s.heading} className="rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+                      <div
+                        key={s.heading}
+                        className="rounded-2xl border border-white/10 bg-white/[0.03] p-5"
+                      >
                         <div className="flex items-start gap-4">
                           {s.n && (
-                            <div className="font-display text-2xl font-extrabold text-accent/80">{s.n}</div>
+                            <div className="font-display text-2xl font-extrabold text-accent/80">
+                              {s.n}
+                            </div>
                           )}
                           <div className="flex-1">
-                            <h5 className="font-display text-base font-bold text-dark-foreground">{s.heading}</h5>
+                            <h5 className="font-display text-base font-bold text-dark-foreground">
+                              {s.heading}
+                            </h5>
                             {s.intro && (
-                              <p className="mt-2 text-[14px] leading-relaxed text-dark-foreground/70">{s.intro}</p>
+                              <p className="mt-2 text-[14px] leading-relaxed text-dark-foreground/70">
+                                {s.intro}
+                              </p>
                             )}
                             {s.bullets && (
                               <ul className="mt-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
                                 {s.bullets.map((b) => (
-                                  <li key={b} className="flex gap-2 text-[14px] leading-relaxed text-dark-foreground/80">
+                                  <li
+                                    key={b}
+                                    className="flex gap-2 text-[14px] leading-relaxed text-dark-foreground/80"
+                                  >
                                     <span className="mt-2 size-1 shrink-0 rounded-full bg-accent" />
                                     <span>{b}</span>
                                   </li>
@@ -770,7 +1039,9 @@ export function FeaturedWork() {
                               </ul>
                             )}
                             {s.outro && (
-                              <p className="mt-3 text-[13px] italic leading-relaxed text-dark-foreground/60">{s.outro}</p>
+                              <p className="mt-3 text-[13px] italic leading-relaxed text-dark-foreground/60">
+                                {s.outro}
+                              </p>
                             )}
                           </div>
                         </div>
@@ -782,12 +1053,16 @@ export function FeaturedWork() {
 
               {active.details.funnel && active.details.funnel.length > 0 && (
                 <div className="mt-6">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">The Marketing Funnel</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    The Marketing Funnel
+                  </h4>
                   <div className="mt-4 flex flex-col items-center gap-2">
                     {active.details.funnel?.map((step, idx) => (
                       <div key={step} className="flex flex-col items-center gap-2">
                         <div className="rounded-xl border border-white/10 bg-gradient-to-br from-accent/10 to-white/[0.02] px-5 py-2.5 text-center">
-                          <span className="text-[14px] font-semibold text-dark-foreground">{step}</span>
+                          <span className="text-[14px] font-semibold text-dark-foreground">
+                            {step}
+                          </span>
                         </div>
                         {idx < active.details.funnel!.length - 1 && (
                           <div className="h-4 w-px bg-accent/40" />
@@ -800,19 +1075,32 @@ export function FeaturedWork() {
 
               {active.details.whyDifferent && (
                 <div className="mt-6 rounded-2xl border border-accent/20 bg-accent/5 p-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-accent">Why This Project Was Different</h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">{active.details.whyDifferent}</p>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-accent">
+                    Why This Project Was Different
+                  </h4>
+                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/80">
+                    {active.details.whyDifferent}
+                  </p>
                 </div>
               )}
 
               {active.details.projects && (
                 <div className="mt-6">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Key Projects Led</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Key Projects Led
+                  </h4>
                   <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
                     {active.details.projects.items.map((p) => (
-                      <div key={p.name} className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-transparent p-4">
-                        <div className="font-display text-base font-bold text-dark-foreground">{p.name}</div>
-                        <p className="mt-1.5 text-[13px] leading-relaxed text-dark-foreground/70">{p.description}</p>
+                      <div
+                        key={p.name}
+                        className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.04] to-transparent p-4"
+                      >
+                        <div className="font-display text-base font-bold text-dark-foreground">
+                          {p.name}
+                        </div>
+                        <p className="mt-1.5 text-[13px] leading-relaxed text-dark-foreground/70">
+                          {p.description}
+                        </p>
                       </div>
                     ))}
                   </div>
@@ -821,10 +1109,15 @@ export function FeaturedWork() {
 
               {active.details.outcomes && (
                 <div className="mt-6">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Outcomes</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Outcomes
+                  </h4>
                   <ul className="mt-3 space-y-2">
                     {active.details.outcomes.items.map((o) => (
-                      <li key={o} className="flex gap-2 text-[15px] leading-relaxed text-dark-foreground/85">
+                      <li
+                        key={o}
+                        className="flex gap-2 text-[15px] leading-relaxed text-dark-foreground/85"
+                      >
                         <span className="text-accent">✓</span>
                         <span>{o}</span>
                       </li>
@@ -835,20 +1128,34 @@ export function FeaturedWork() {
 
               {active.details.lesson && (
                 <div className="mt-6 rounded-2xl border-l-2 border-accent bg-white/[0.03] p-5">
-                  <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-accent">Lessons Learned</div>
-                  <h5 className="mt-2 font-display text-lg font-bold text-dark-foreground">{active.details.lesson.heading}</h5>
+                  <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-accent">
+                    Lessons Learned
+                  </div>
+                  <h5 className="mt-2 font-display text-lg font-bold text-dark-foreground">
+                    {active.details.lesson.heading}
+                  </h5>
                   {active.details.lesson.body.map((p, idx) => (
-                    <p key={idx} className="mt-3 text-[15px] leading-relaxed text-dark-foreground/75">{p}</p>
+                    <p
+                      key={idx}
+                      className="mt-3 text-[15px] leading-relaxed text-dark-foreground/75"
+                    >
+                      {p}
+                    </p>
                   ))}
                 </div>
               )}
 
               {active.details.highlights && (
                 <div className="mt-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Key Highlights</h4>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Key Highlights
+                  </h4>
                   <ul className="mt-2 space-y-2">
                     {active.details.highlights.map((h) => (
-                      <li key={h} className="flex gap-2 text-[15px] leading-relaxed text-dark-foreground/75">
+                      <li
+                        key={h}
+                        className="flex gap-2 text-[15px] leading-relaxed text-dark-foreground/75"
+                      >
                         <span className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
                         <span>{h}</span>
                       </li>
@@ -859,8 +1166,12 @@ export function FeaturedWork() {
 
               {active.details.impact && (
                 <div className="mt-5">
-                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">Impact</h4>
-                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/75">{active.details.impact}</p>
+                  <h4 className="font-display text-sm font-bold uppercase tracking-wider text-dark-foreground/80">
+                    Impact
+                  </h4>
+                  <p className="mt-2 text-[15px] leading-relaxed text-dark-foreground/75">
+                    {active.details.impact}
+                  </p>
                 </div>
               )}
 
@@ -874,7 +1185,6 @@ export function FeaturedWork() {
                   </span>
                 ))}
               </div>
-
             </>
           )}
         </DialogContent>
